@@ -28,7 +28,7 @@ pwa_meta=meta+'''<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest">
 '''
 safe='<style>body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html,body{overscroll-behavior:none}</style>\n'
-reg="<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js'));</script>\n"
+reg="<script>if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let done=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!done&&!document.getElementById('home').hidden){done=true;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()))}</script>\n"
 page='<!doctype html>\n<html lang="vi"><head>'+pwa_meta+phead+'</style>'+safe+'</head><body>'+rest+reg+'</body></html>\n'
 open('dist/index.html','w').write(page)
 assets=['./','index.html','fonts.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']+['fonts/'+f for f in fonts]
