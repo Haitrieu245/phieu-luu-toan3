@@ -209,3 +209,30 @@
 .sol-ex p{margin:4px 0}
 .sol-ex .sol-eq{font-size:20px}
 .q-lines{display:grid;gap:6px;justify-items:center;margin:8px 0}
+/* ----- Giải toán có lời văn ----- */
+.gt-t .sent{cursor:pointer;border-radius:8px;padding:1px 3px;transition:background .2s}
+.gt-t .sent:hover{background:var(--sky-2)}
+.gt-t .sent.no{background:var(--coral-2)}
+.gt-t .sent.q-on{background:var(--sun-2);box-shadow:inset 0 -3px 0 var(--sun)}
+.kw.on{background:#FFE58A;border-radius:5px;padding:0 3px;box-shadow:0 0 0 2px var(--sun)}
+.gt-tt{background:#F3F0FF;border:2px solid #D9CCFF;border-radius:16px;padding:10px 14px;font-weight:700;font-size:18px;text-align:left}
+.gt-tt .sol-t{text-decoration:none;color:var(--grape-d);margin-bottom:4px}
+.tt-l{margin:5px 0}.tt-k{color:var(--ink-2)}
+.tt-q{color:var(--grape-d);font-family:var(--display);font-size:22px}
+.gt-tt .box{font-family:var(--display)}
+.gt-tt .box.cur,.gtp .sol-eq .box.cur{outline:4px solid var(--sun);outline-offset:2px}
+.gt-dia-w{display:flex;justify-content:center;margin-top:8px}
+.gt-dia{max-width:360px}
+.gt-dia .dn{font-family:var(--body);font-size:14px;font-weight:800;fill:var(--ink)}
+.gt-dia .dt{font-size:14px;fill:var(--ink-2)}
+.gt-dia .dq{font-size:18px;fill:var(--grape-d)}
+.gt-dia .dl{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.gt-dia .dk{stroke:var(--ink);stroke-width:2.5}
+.gt-dia .dg{stroke:var(--coral);stroke-width:3;stroke-dasharray:6 4}
+.gt-dia .dgk{stroke:var(--coral);stroke-width:2}
+.gt-dia .db{fill:none;stroke:var(--grape);stroke-width:2.5}
+.gt-tt .why{margin-top:8px;background:#fff;border-radius:12px;padding:6px 10px;font-size:16px}
+.gtp .sol-box{text-align:left}
+.gt-row{margin:8px 0}
+.gt-blank{color:var(--line);font-weight:800}
+.stepn.alt{background:var(--water)}
